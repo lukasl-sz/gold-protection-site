@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seja um revendedor · Gold Protection</title>
+  <meta name="description" content="Máquina de películas de blindagem, caixas de filmes e insumos para lojistas. Seja um revendedor Gold Protection e aumente seu faturamento em até 70%.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="https://cdn.awsli.com.br/400x300/748/748318/logo/selogold--3--1shlnc87sw.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.awsli.com.br">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>!function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('curtain');setTimeout(function(){if(!window.__gpMotion)d.classList.remove('curtain')},3500)}}(document.documentElement)</script>
+  <script defer src="assets/vendor/gsap/gsap.min.js"></script>
+  <script defer src="assets/vendor/gsap/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/gsap/SplitText.min.js"></script>
+  <script defer src="assets/js/motion.js"></script>
+</head>
+<body data-page="revenda">
+
+<main>
+  <!-- HERO B2B -->
+  <section class="hero">
+    <div class="shield-mark" aria-hidden="true"><img src="https://cdn.awsli.com.br/400x300/748/748318/logo/selogold--3--1shlnc87sw.png" alt=""></div>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a><span>/</span><span>Para lojistas</span></nav>
+          <span class="eyebrow">Programa de revenda</span>
+          <h1 class="display" style="font-size:clamp(42px,6vw,92px)">A máquina que faz a sua loja <span class="gold">faturar mais.</span></h1>
+          <p class="lead">Máquina de películas de blindagem, filmes Gold Protection e suporte de quem entende do balcão. Aumente seu faturamento em até 70%.</p>
+          <div class="actions">
+            <a class="btn btn-gold" href="#cadastro">Quero ser revendedor</a>
+            <a class="btn btn-ghost" href="#maquina">Ver a máquina</a>
+          </div>
+        </div>
+        <div class="studio flat reveal" style="aspect-ratio:1/1"><img src="https://cdn.awsli.com.br/1000x1000/748/748318/produto/221856555/img_2663-f5o3kf1hmu.jpg" alt="Máquina de películas de blindagem preta" fetchpriority="high"></div>
+      </div>
+
+      <div class="kpis" style="margin-top:clamp(56px,7vw,96px)">
+        <div><strong class="gold">até <span data-count="70">70</span>%</strong><span>a mais de faturamento para a sua loja</span></div>
+        <div><strong><span data-count="0.02" data-from="1" data-dec="2">0,02</span> mm</strong><span>de precisão de corte</span></div>
+        <div><strong><span data-count="208">208</span> mm</strong><span>de largura máxima de corte — celulares e tablets</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÁQUINA -->
+  <section class="section alt" id="maquina">
+    <div class="wrap feature">
+      <div style="display:grid;gap:14px">
+        <div class="studio flat" style="aspect-ratio:1/1"><img id="machine-img" src="https://cdn.awsli.com.br/1000x1000/748/748318/produto/221856555/img_2663-f5o3kf1hmu.jpg" alt="Máquina de Blindagem Preta" loading="lazy"></div>
+        <div class="machine-switch" role="group" aria-label="Cor da máquina">
+          <button class="chip" data-machine="maquina-preta" aria-pressed="true">Preta</button>
+          <button class="chip" data-machine="maquina-branca" aria-pressed="false">Branca</button>
+        </div>
+      </div>
+      <div class="feature-copy">
+        <span class="eyebrow">Máquina de películas de blindagem</span>
+        <h2 class="h2">Tela HD, Android e corte de precisão.</h2>
+        <p class="lead">Versão fidelizada: funciona com os filmes de blindagem Gold Protection, garantindo o padrão de qualidade em cada aplicação.</p>
+        <ul class="spec-list" id="machine-specs"></ul>
+        <div style="display:grid;gap:12px">
+          <span class="muted" style="font-size:13px">Itens inclusos</span>
+          <ul class="checks" id="machine-includes" style="list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:1fr 1fr"></ul>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-gold" data-wa="Olá! Sou lojista e quero saber o preço e o pacote de benefícios da Máquina de Películas de Blindagem." href="#">Consultar preço e benefícios</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILMES -->
+  <section class="section" id="filmes">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="stack"><span class="eyebrow">Caixas de filmes</span><h2 class="h2">A linha completa para o seu balcão.</h2><p class="lead">Preço de atacado sob consulta com o nosso time comercial.</p></div>
+      </div>
+      <div class="box-grid" id="boxes"></div>
+    </div>
+  </section>
+
+  <!-- INSUMOS -->
+  <section class="section alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="stack"><span class="eyebrow">Insumos</span><h2 class="h2">Reposição com preço na tela.</h2></div>
+        <a class="link-arrow" href="loja.html?cat=instalacao">Ver todos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="grid" id="supplies"></div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS B2B -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="stack"><span class="eyebrow">Revendedores</span><h2 class="h2">Quem já é Gold.</h2></div></div>
+      <div class="quotes q2" id="b2b-quotes"></div>
+    </div>
+  </section>
+
+  <!-- CADASTRO -->
+  <section class="section tight" id="cadastro">
+    <div class="wrap">
+      <div class="finder reveal">
+        <div style="display:grid;gap:18px">
+          <span class="eyebrow">Cadastro de revendedor</span>
+          <h2 class="h2">Vamos conversar sobre a sua loja.</h2>
+          <p class="lead">Preencha e continue no WhatsApp com o nosso time comercial. Resposta em horário comercial.</p>
+        </div>
+        <form id="lead" class="form-grid">
+          <div class="form-grid two">
+            <label class="f">Seu nome<input class="input" name="name" required autocomplete="name"></label>
+            <label class="f">Nome da loja<input class="input" name="store" required autocomplete="organization"></label>
+          </div>
+          <label class="f">Cidade / UF<input class="input" name="city" required placeholder="Ex.: Feira de Santana / BA"></label>
+          <label class="f">Interesse
+            <select class="input select" name="interest" style="border-radius:12px;height:54px">
+              <option>Máquina de blindagem + filmes</option>
+              <option>Somente caixas de filmes</option>
+              <option>Cabos e carregadores para revenda</option>
+              <option>Insumos de instalação</option>
+            </select>
+          </label>
+          <button class="btn btn-gold btn-block" type="submit" style="margin-top:6px">Continuar no WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

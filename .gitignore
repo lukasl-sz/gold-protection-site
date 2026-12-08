@@ -1,0 +1,8 @@
+# Configurações locais do Claude
+.claude/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+node_modules/
